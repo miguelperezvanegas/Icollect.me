@@ -23,4 +23,5 @@ Aquí compartimos las principales áreas en las que estamos trabajando para mejo
 ---
 
 ¿Tienes una idea o te falta un modelo en el catálogo?  
-👉 [Proponer una mejora](../../issues/new?template=feature_request.yml) · [Solicitar un modelo](../../issues/new?template=catalog_request.yml)
+👉 [Proponer una mejora](https://github.com/miguelperezvanegas/Icollect.me/issues/new?template=feature_request.yml) · [Solicitar un modelo](https://github.com/miguelperezvanegas/Icollect.me/issues/new?template=catalog_request.yml)
+

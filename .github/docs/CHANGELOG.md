@@ -32,3 +32,4 @@ Registro público de mejoras visibles para coleccionistas en **[iCollect.me](htt
 * **Photo & Profile Privacy Shield:** Your garage is private by default, personal photos are protected, and public profiles expose only approved public fields.
 * **Escrow Trades, Chat & Official Receipts:** End-to-end buy/sell and 1-for-1 trade flows with safe deposit, cancellation returns, real-time chat, and physical delivery confirmation.
 * **Session Recovery & Offline Resilience:** Cleaner handling of network drops and safe manual retry screens.
+

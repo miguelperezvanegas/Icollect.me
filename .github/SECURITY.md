@@ -23,3 +23,4 @@ If you discover a potential security or privacy issue:
 * Include clear reproduction steps and the browser/device used when applicable.
 
 Thank you for practicing responsible disclosure.
+

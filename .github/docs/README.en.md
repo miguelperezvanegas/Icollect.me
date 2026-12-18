@@ -1,11 +1,11 @@
 <p align="center">
   <a href="https://icollect.me">
-    <img src="assets/banner.jpg" alt="iCollect.me — Diecast Collector Platform" width="100%" />
+    <img src="../assets/banner.jpg" alt="iCollect.me — Diecast Collector Platform" width="100%" />
   </a>
 </p>
 
 <p align="center">
-  <a href="README.md">🇪🇸 Leer en Español</a> &nbsp;|&nbsp; <strong>🇺🇸 English</strong>
+  <a href="../../README.md">🇪🇸 Leer en Español</a> &nbsp;|&nbsp; <strong>🇺🇸 English</strong>
 </p>
 
 <p align="center">
@@ -47,13 +47,13 @@
 ## 📸 Visual Tour
 
 <p align="center">
-  <img src="assets/screenshots/slide1_capture.png" alt="Model capture" width="32%" />
-  <img src="assets/screenshots/slide2_ai.png" alt="AI recognition" width="32%" />
-  <img src="assets/screenshots/slide3_code.png" alt="Code lookup" width="32%" />
+  <img src="../assets/screenshots/slide1_capture.png" alt="Model capture" width="32%" />
+  <img src="../assets/screenshots/slide2_ai.png" alt="AI recognition" width="32%" />
+  <img src="../assets/screenshots/slide3_code.png" alt="Code lookup" width="32%" />
 </p>
 <p align="center">
-  <img src="assets/screenshots/slide4_form.png" alt="Model spec sheet" width="48%" />
-  <img src="assets/screenshots/slide5_showcase.png" alt="Garage & Showcase" width="48%" />
+  <img src="../assets/screenshots/slide4_form.png" alt="Model spec sheet" width="48%" />
+  <img src="../assets/screenshots/slide5_showcase.png" alt="Garage & Showcase" width="48%" />
 </p>
 
 ---
@@ -72,16 +72,17 @@ No app store downloads or desktop executables needed:
 
 This repository is the **official public product showcase & community hub** for iCollect.me *(source code is proprietary and not publicly distributed)*. Here you can:
 
-* 🐞 **[Report a Bug](../../issues/new?template=bug_report.yml)**
-* 💡 **[Request a Feature](../../issues/new?template=feature_request.yml)**
-* 🚗 **[Request a Missing Model or 3D Render](../../issues/new?template=catalog_request.yml)**
+* 🐞 **[Report a Bug](https://github.com/miguelperezvanegas/Icollect.me/issues/new?template=bug_report.yml)**
+* 💡 **[Request a Feature](https://github.com/miguelperezvanegas/Icollect.me/issues/new?template=feature_request.yml)**
+* 🚗 **[Request a Missing Model or 3D Render](https://github.com/miguelperezvanegas/Icollect.me/issues/new?template=catalog_request.yml)**
 * 📋 **[Release Notes (`CHANGELOG.md`)](CHANGELOG.md)**
 * 🗺️ **[Public Roadmap (`ROADMAP.md`)](ROADMAP.md)**
-* 🛟 **[Help & Support (`SUPPORT.md`)](SUPPORT.md)**
-* 🔒 **[Privacy (`PRIVACY.md`)](PRIVACY.md)** · **[Security (`SECURITY.md`)](SECURITY.md)**
+* 🛟 **[Help & Support (`SUPPORT.md`)](../SUPPORT.md)**
+* 🔒 **[Privacy (`PRIVACY.md`)](PRIVACY.md)** · **[Security (`SECURITY.md`)](../SECURITY.md)**
 
 ---
 
 <p align="center">
   Built with ❤️ for Hot Wheels & diecast collectors · <a href="https://icollect.me">icollect.me</a>
 </p>
+

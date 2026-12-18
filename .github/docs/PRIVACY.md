@@ -19,3 +19,4 @@ Resumen informativo sobre cómo **[iCollect.me](https://icollect.me)** protege t
 * **Google Sign-In:** We rely on Google authentication and never store separate passwords.
 * **Controlled Public Profiles:** Public profiles (`/@handle`) expose only approved public presentation fields (display name, avatar, optional public links, and active public listings).
 * **Account & Data Deletion:** During the current stage, to request full deletion of your account and associated data, email **`support@icollect.me`** from the email address linked to your account.
+

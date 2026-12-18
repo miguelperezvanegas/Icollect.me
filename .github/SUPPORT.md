@@ -14,9 +14,9 @@ iCollect.me es una **aplicación web progresiva (PWA)**, por lo que no requiere 
 * **PC / Mac (Chrome o Edge):** Haz clic en el ícono de **Instalar** al extremo derecho de la barra de direcciones.
 
 ### ¿Encontraste un problema o tienes una sugerencia?
-* 🐞 **Error técnico:** [Abrir reporte de error](../../issues/new?template=bug_report.yml)
-* 💡 **Sugerencia o mejora:** [Proponer una idea](../../issues/new?template=feature_request.yml)
-* 🚗 **Falta un modelo en el catálogo:** [Solicitar modelo / render 3D](../../issues/new?template=catalog_request.yml)
+* 🐞 **Error técnico:** [Abrir reporte de error](https://github.com/miguelperezvanegas/Icollect.me/issues/new?template=bug_report.yml)
+* 💡 **Sugerencia o mejora:** [Proponer una idea](https://github.com/miguelperezvanegas/Icollect.me/issues/new?template=feature_request.yml)
+* 🚗 **Falta un modelo en el catálogo:** [Solicitar modelo / render 3D](https://github.com/miguelperezvanegas/Icollect.me/issues/new?template=catalog_request.yml)
 * ✉️ **Soporte directo (cuenta o privacidad):** `support@icollect.me`
 
 ---
@@ -35,7 +35,8 @@ iCollect.me is a **Progressive Web App (PWA)** — no app store or desktop insta
 * **Desktop (Chrome / Edge):** Click the **Install** icon in the address bar.
 
 ### Need Help or Want to Share Feedback?
-* 🐞 **Bug report:** [Submit a bug report](../../issues/new?template=bug_report.yml)
-* 💡 **Feature idea:** [Submit a feature request](../../issues/new?template=feature_request.yml)
-* 🚗 **Missing catalog model:** [Request a model / 3D render](../../issues/new?template=catalog_request.yml)
+* 🐞 **Bug report:** [Submit a bug report](https://github.com/miguelperezvanegas/Icollect.me/issues/new?template=bug_report.yml)
+* 💡 **Feature idea:** [Submit a feature request](https://github.com/miguelperezvanegas/Icollect.me/issues/new?template=feature_request.yml)
+* 🚗 **Missing catalog model:** [Request a model / 3D render](https://github.com/miguelperezvanegas/Icollect.me/issues/new?template=catalog_request.yml)
 * ✉️ **Direct account / privacy support:** `support@icollect.me`
+
