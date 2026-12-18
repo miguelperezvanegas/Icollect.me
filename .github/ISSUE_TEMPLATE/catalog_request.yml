@@ -1,0 +1,50 @@
+name: 🚗 Solicitar modelo en Catálogo 3D / Catalog Model Request
+description: Pide agregar un casting, variante o render 3D faltante en el catálogo / Request a missing Hot Wheels model or 3D render
+title: "[Catalog]: "
+labels: ["catalog"]
+body:
+  - type: input
+    id: model_name
+    attributes:
+      label: Nombre oficial del modelo / Official Model Name
+      placeholder: "Ej: '71 Datsun 510 Wagon"
+    validations:
+      required: true
+
+  - type: input
+    id: toy_code
+    attributes:
+      label: Código Mattel (Toy#) / Mattel Toy# Code
+      placeholder: "Ej: JBB76, HKC57 (reverso del blister)"
+    validations:
+      required: false
+
+  - type: input
+    id: year_series
+    attributes:
+      label: Año y Serie / Year & Series
+      placeholder: "Ej: 2025 · HW J-Imports (3/10)"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: line
+    attributes:
+      label: Línea / Line
+      options:
+        - Mainline
+        - Treasure Hunt (TH)
+        - Super Treasure Hunt (STH)
+        - ZAMAC
+        - Silver Series / Themed
+        - Premium (Car Culture / Boulevard / Pop Culture)
+        - RLC / Chase
+        - Otra / Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: notes
+    attributes:
+      label: Color, variante o foto de referencia / Color, Variant or Reference Photo (Opcional)
+      placeholder: Puedes indicar color principal, ruedas o arrastrar una foto de referencia.

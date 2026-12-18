@@ -1,0 +1,78 @@
+name: 🐞 Reportar un error / Bug Report
+description: Reporta un fallo visual, técnico o de funcionamiento en iCollect.me / Report a bug on iCollect.me
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Gracias por ayudar a mejorar **iCollect.me**. Por favor **no incluyas** contraseñas, tokens ni datos personales sensibles.
+        *Thanks for helping improve **iCollect.me**. Please **do not include** passwords, tokens, or sensitive personal data.*
+
+  - type: dropdown
+    id: device
+    attributes:
+      label: Dispositivo / Device
+      options:
+        - iPhone / iPad (iOS)
+        - Teléfono / Tablet Android
+        - Computadora Windows
+        - Computadora Mac
+        - Otro / Other
+    validations:
+      required: true
+
+  - type: dropdown
+    id: browser
+    attributes:
+      label: Navegador / Browser
+      options:
+        - Safari
+        - Google Chrome
+        - Microsoft Edge
+        - Firefox
+        - App instalada en pantalla de inicio (PWA)
+        - Otro / Other
+    validations:
+      required: true
+
+  - type: dropdown
+    id: section
+    attributes:
+      label: Sección de la app / App Section
+      options:
+        - Escáner IA / AI Scanner
+        - Garaje Digital / Digital Garage
+        - Catálogo Oficial 3D / 3D Catalog
+        - La Cueva & Bazar / Marketplace
+        - Intercambios & Chat / Trades & Chat
+        - Estadísticas / Stats
+        - Perfil & Sesión / Profile & Login
+        - Tienda Oficial / Official Shop
+        - Otra / Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Pasos para reproducir / Steps to Reproduce
+      placeholder: |
+        1. Entré a ...
+        2. Hice clic en ...
+        3. Ocurrió ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Qué esperabas vs. qué ocurrió / Expected vs. Actual Behavior
+    validations:
+      required: true
+
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Capturas o notas adicionales / Screenshots or Extra Context (Opcional)
+      placeholder: Puedes arrastrar imágenes aquí / You can drag and drop screenshots here.

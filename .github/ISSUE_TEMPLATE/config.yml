@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 🌐 Abrir aplicación web iCollect.me / Launch iCollect.me
+    url: https://icollect.me
+    about: Accede directamente a la aplicación web desde tu navegador (iOS, Android o PC).
+  - name: 🛟 Guía de ayuda e instalación PWA / Help & PWA Guide
+    url: https://github.com/miguelperezvanegas/Icollect.me/blob/main/SUPPORT.md
+    about: Cómo usar iCollect.me e instalarla en tu pantalla de inicio sin descargar instaladores.

@@ -1,0 +1,35 @@
+name: 💡 Proponer mejora / Feature Request
+description: Sugiere una función nueva o mejora para coleccionistas / Suggest a new feature or improvement
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: ¿Qué problema resuelve o qué te gustaría lograr? / What problem does this solve?
+      placeholder: Describe tu caso de uso como coleccionista...
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Idea o solución propuesta / Proposed Solution
+      placeholder: ¿Cómo te imaginas que funcionaría en iCollect.me?
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Área principal / Area
+      options:
+        - Escáner IA / AI Scanner
+        - Garaje Digital / Digital Garage
+        - Catálogo Oficial 3D / 3D Catalog
+        - Bazar & Intercambios / Marketplace & Trades
+        - Estadísticas / Stats
+        - Comunidad & Perfil / Social & Profile
+        - Otro / Other
+    validations:
+      required: false
