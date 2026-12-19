@@ -10,6 +10,7 @@
 
 <p align="center">
   <a href="https://icollect.me"><img src="https://img.shields.io/badge/Abrir_App-icollect.me-10b981?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Abrir iCollect.me" /></a>
+  <a href="https://github.com/miguelperezvanegas/Icollect.me/releases/latest"><img src="https://img.shields.io/github/v/release/miguelperezvanegas/Icollect.me?display_name=tag&style=for-the-badge&color=f59e0b&label=Latest%20Release" alt="Última Versión" /></a>
   <img src="https://img.shields.io/badge/Tipo-Web_App_%2F_PWA-18181b?style=for-the-badge" alt="Web App / PWA" />
   <img src="https://img.shields.io/badge/Idiomas-ES_%2F_EN-27272a?style=for-the-badge" alt="Bilingüe ES/EN" />
 </p>
@@ -85,3 +86,4 @@ Este repositorio es el **portal público oficial de producto y comunidad** de iC
 <p align="center">
   Hecho con ❤️ para coleccionistas de Hot Wheels y diecast · <a href="https://icollect.me">icollect.me</a>
 </p>
+
