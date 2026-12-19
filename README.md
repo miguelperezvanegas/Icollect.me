@@ -27,7 +27,7 @@
 
 👉 **[Open iCollect.me](https://icollect.me)**
 
-* **Guest Mode:** Explore the official 3D catalog, marketplace, and scanner before signing in.
+* **Guest Mode:** Explore the official 3D catalog and marketplace, or look up a model by its Mattel Toy# code. Sign in with Google to scan photos using AI.
 * **Collector Account:** Sign in with Google to save your private garage, bookmark favorites, comment, and complete escrow-protected trades.
 
 ---

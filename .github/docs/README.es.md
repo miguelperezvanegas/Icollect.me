@@ -27,7 +27,7 @@
 
 👉 **[Entrar a iCollect.me](https://icollect.me)**
 
-* **Modo invitado:** Explora el catálogo oficial 3D, el bazar y el escáner antes de crear tu cuenta.
+* **Modo invitado:** Explora el catálogo oficial 3D y el bazar, o busca un modelo por su código Mattel Toy#. Inicia sesión con Google para escanear fotos con IA.
 * **Cuenta de coleccionista:** Inicia sesión con Google para guardar tu garaje privado, marcar favoritos, comentar y realizar intercambios seguros.
 
 ---

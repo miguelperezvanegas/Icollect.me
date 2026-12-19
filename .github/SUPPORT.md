@@ -4,7 +4,7 @@
 
 ### Cómo empezar en iCollect.me
 1. Abre **[https://icollect.me](https://icollect.me)** desde tu navegador (móvil o computadora).
-2. Puedes explorar el **Catálogo 3D**, **La Cueva / Bazar** y el **Escáner** como invitado.
+2. Como invitado puedes explorar el **Catálogo 3D**, **La Cueva / Bazar** y buscar modelos por código Mattel Toy#. Para escanear fotos con IA, inicia sesión con Google.
 3. Pulsa **Iniciar sesión con Google** para crear tu garaje digital privado, guardar tus modelos y participar en intercambios.
 
 ### Instalar iCollect.me en tu pantalla de inicio (PWA)
@@ -25,7 +25,7 @@ iCollect.me es una **aplicación web progresiva (PWA)**, por lo que no requiere 
 
 ### Getting Started with iCollect.me
 1. Open **[https://icollect.me](https://icollect.me)** in your browser (mobile or desktop).
-2. Browse the **3D Catalog**, **The Cave / Marketplace**, and **Scanner** as a guest.
+2. As a guest, browse the **3D Catalog**, **The Cave / Marketplace**, and look up models by Mattel Toy# code. Sign in with Google to scan photos using AI.
 3. Click **Sign in with Google** to build your private digital garage, save models, and trade safely.
 
 ### Installing iCollect.me on Your Home Screen (PWA)
